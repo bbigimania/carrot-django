@@ -1,0 +1,7 @@
+.git
+.github
+*.md
+node_modules
+.env
+*.log
+test-local.sh

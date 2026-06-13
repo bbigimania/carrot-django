@@ -1,0 +1,16 @@
+# Secrets - 절대 커밋 금지
+*.env
+*-token.txt
+.env.local
+kubeconfig
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log
